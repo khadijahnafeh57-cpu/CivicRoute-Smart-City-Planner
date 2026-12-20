@@ -3,12 +3,10 @@
 **Roll No:** 72 (B)
 **Course:** Data Structures Lab (CS-216L)  
 
-A menu-driven Java console application built for the Data Structures Lab Mini Project...
-
 A menu-driven Java console application built for the Data Structures Lab Mini Project. It models a 15-location, 25-road city road network as an undirected weighted graph using custom-built data structures (Polynomial Hash Table, Disjoint Set, and Binary Min-Heap) to solve emergency dispatch, fibre optic network, and fire station placement problems.
 
 ## City Graph Diagram
-![City Graph](city_graph%20.drawio.png)
+![City Graph](city_graph.png)
 
 ## How to Run
 1. Open the `CivicRoute` project in Eclipse (or any Java IDE).
