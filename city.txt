@@ -1,0 +1,41 @@
+15 25
+Central_Hospital H
+Satellite_Town N
+Commercial_Market N
+Tech_University N
+Cantt_Station N
+Bahria_Phase4 N
+DHA_Phase2 N
+Saddar_Bazaar N
+Ayub_Park N
+Airport_Chowk N
+Fauji_Foundation_Hospital H
+Committee_Chowk N
+Chaklala_Scheme3 N
+Shifa_Clinic H
+Cricket_Stadium N
+Central_Hospital Satellite_Town 3.2
+Central_Hospital Commercial_Market 2.5
+Central_Hospital Committee_Chowk 1.8
+Satellite_Town Commercial_Market 2.1
+Satellite_Town Cricket_Stadium 1.9
+Commercial_Market Tech_University 4.0
+Tech_University Cricket_Stadium 3.4
+Tech_University Chaklala_Scheme3 2.8
+Committee_Chowk Saddar_Bazaar 2.2
+Saddar_Bazaar Cantt_Station 1.5
+Cantt_Station Ayub_Park 3.1
+Cantt_Station Chaklala_Scheme3 2.7
+Ayub_Park Fauji_Foundation_Hospital 2.0
+Ayub_Park DHA_Phase2 4.5
+Fauji_Foundation_Hospital DHA_Phase2 3.3
+Fauji_Foundation_Hospital Bahria_Phase4 4.2
+DHA_Phase2 Bahria_Phase4 2.6
+Chaklala_Scheme3 Airport_Chowk 3.8
+Airport_Chowk Bahria_Phase4 5.1
+Airport_Chowk Shifa_Clinic 2.4
+Shifa_Clinic Commercial_Market 3.6
+Shifa_Clinic Committee_Chowk 2.9
+Cricket_Stadium Committee_Chowk 3.0
+Saddar_Bazaar Ayub_Park 2.5
+Bahria_Phase4 Shifa_Clinic 4.8
